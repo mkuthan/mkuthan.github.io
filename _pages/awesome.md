@@ -5,6 +5,8 @@ permalink: /awesome/
 
 When I found an interesting article or resource, if something opened my eyes I documented it here.
 
+* [Git worktrees](https://dev.to/metal3d/git-worktree-like-a-boss-2j1b) - Trick with bare repository where main/master branch is yet another worktree.
+
 * [Egres: Postgres compatible database for heavy, multi-tenant workloads](https://manishrjain.com/egres) - Aside from Egress, there are many performance-related details regarding MySQL and PostgreSQL.
 
 * [The AI-Native Software Development Lifecycle](https://arxiv.org/pdf/2408.03416) - White paper proposes the emergence of a fully AI-native SDLC, where AI is integrated seamlessly into every phase of development, from planning to deployment.
